@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BSIT-3-C Attendance Information Management System</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="row noprint">
+  <div class="grow">
+    <h1 id="title">BSIT-3-C Attendance</h1>
+    <p>Information Management System · records stay in this browser</p>
+  </div>
+  <button class="btn ghost hbtn" id="out" data-act="logout" hidden>Log out</button>
+</header>
+<nav id="nav" role="tablist" class="noprint">
+  <button role="tab" data-tab="dash" aria-selected="true">Dashboard</button>
+  <button role="tab" data-tab="take" aria-selected="false">Attendance</button>
+  <button role="tab" data-tab="roster" aria-selected="false">Students</button>
+  <button role="tab" data-tab="report" aria-selected="false">Reports</button>
+  <button role="tab" data-tab="settings" aria-selected="false">Settings</button>
+</nav>
+<main id="app"></main>
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
